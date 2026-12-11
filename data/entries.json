@@ -1,0 +1,38 @@
+[
+  {
+    "name": "SVIGHNESH",
+    "category": "Visual storytelling",
+    "url": "https://github.com/SVIGHNESH",
+    "primary_source": "https://github.com/SVIGHNESH/SVIGHNESH",
+    "affiliation_source": "https://github.com/SVIGHNESH/SVIGHNESH",
+    "affiliation_evidence": "README explicitly states India and AKTU.",
+    "description": "Organizes from-scratch systems projects by technical approach, with a contribution-snake animation.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "techniques": [
+        "Markdown sections",
+        "contribution snake"
+      ],
+      "license": "not asserted"
+    }
+  },
+  {
+    "name": "Abbhiishek",
+    "category": "Creative Markdown and SVG",
+    "url": "https://github.com/Abbhiishek",
+    "primary_source": "https://github.com/Abbhiishek/Abbhiishek",
+    "affiliation_source": "https://github.com/Abbhiishek",
+    "affiliation_evidence": "Profile code block explicitly states Kolkata, India.",
+    "description": "Uses a compact JavaScript object as a self-introduction and links recent experiments.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "techniques": [
+        "JavaScript code block",
+        "project links"
+      ],
+      "license": "not asserted"
+    }
+  }
+]

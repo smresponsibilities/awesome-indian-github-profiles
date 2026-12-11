@@ -1,0 +1,23 @@
+{
+  "requested_topics": [
+    "awesome",
+    "awesome-list",
+    "india",
+    "developer-community",
+    "open-source",
+    "curated-list",
+    "directory",
+    "github-profile",
+    "profile-readme",
+    "github-readme",
+    "readme-showcase",
+    "github-profile-readme",
+    "creative-coding"
+  ],
+  "applied_topics": [],
+  "visibility": "public",
+  "issues": true,
+  "homepage": null,
+  "social_preview": "not configured",
+  "reason": "Connector has no repository-settings or label creation mutation. Apply in GitHub UI after review."
+}
