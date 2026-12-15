@@ -6,13 +6,7 @@ Find profile READMEs worth studying for their presentation techniques, not follo
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
-## Visual storytelling
-
-- [SVIGHNESH](https://github.com/SVIGHNESH) — Organizes from-scratch systems projects by technical approach, with a contribution-snake animation. [Evidence](https://github.com/SVIGHNESH/SVIGHNESH).
-
-## Creative Markdown and SVG
-
-- [Abbhiishek](https://github.com/Abbhiishek) — Uses a compact JavaScript object as a self-introduction and links recent experiments. [Evidence](https://github.com/Abbhiishek).
+No entries have cleared all admission gates yet. This is a review branch, not a launch-ready directory.
 
 ## Contribute
 
