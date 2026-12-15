@@ -1,0 +1,1891 @@
+{
+  "date": "2026-12-12",
+  "method": "GitHub repository search; results are unqualified and may include false positives. Profile results restricted to matching owner/repository name. Maintainer repositories excluded. Duplicates within this batch collapsed; reconcile with other queues before publication.",
+  "queries": [
+    {
+      "query": "topic:profile-readme India in:readme",
+      "returned": 100
+    },
+    {
+      "query": "topic:github-profile-readme India in:readme",
+      "returned": 88
+    },
+    {
+      "query": "India in:readme github profile README",
+      "returned": 100
+    }
+  ],
+  "unique_leads": 169,
+  "records": [
+    {
+      "url": "https://github.com/a2rp/a2rp",
+      "repository": "a2rp/a2rp",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/a3X3k/a3X3k",
+      "repository": "a3X3k/a3X3k",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aayushker/aayushker",
+      "repository": "aayushker/aayushker",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AayushXL5/AayushXL5",
+      "repository": "AayushXL5/AayushXL5",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abdulbasitbehlim/abdulbasitbehlim",
+      "repository": "abdulbasitbehlim/abdulbasitbehlim",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abhinavk454/abhinavk454",
+      "repository": "abhinavk454/abhinavk454",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AbhishekMaira10/AbhishekMaira10",
+      "repository": "AbhishekMaira10/AbhishekMaira10",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AbiDev2003/AbiDev2003",
+      "repository": "AbiDev2003/AbiDev2003",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abrahamalen/abrahamalen",
+      "repository": "abrahamalen/abrahamalen",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/absid10/absid10",
+      "repository": "absid10/absid10",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aj-seven/Aj-Seven",
+      "repository": "aj-seven/Aj-Seven",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ak2521/ak2521",
+      "repository": "ak2521/ak2521",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/akanshujamwal/akanshujamwal",
+      "repository": "akanshujamwal/akanshujamwal",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Akash1362000/Akash1362000",
+      "repository": "Akash1362000/Akash1362000",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Aman1337g/Aman1337g",
+      "repository": "Aman1337g/Aman1337g",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anant9934/anant9934",
+      "repository": "anant9934/anant9934",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Anigunda/Anigunda",
+      "repository": "Anigunda/Anigunda",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anishkumar127/anishkumar127",
+      "repository": "anishkumar127/anishkumar127",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AniveshGuptaOfficial/AniveshGuptaOfficial",
+      "repository": "AniveshGuptaOfficial/AniveshGuptaOfficial",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AnkushGitRepo/AnkushGitRepo",
+      "repository": "AnkushGitRepo/AnkushGitRepo",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anuj-kumary/anuj-kumary",
+      "repository": "anuj-kumary/anuj-kumary",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anuraagnagar/anuraagnagar",
+      "repository": "anuraagnagar/anuraagnagar",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ApoorvGit/ApoorvGit",
+      "repository": "ApoorvGit/ApoorvGit",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/appuv/appuv",
+      "repository": "appuv/appuv",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Aritro19G/Aritro19G",
+      "repository": "Aritro19G/Aritro19G",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/arnabnandy7/arnabnandy7",
+      "repository": "arnabnandy7/arnabnandy7",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aryanjsx/aryanjsx",
+      "repository": "aryanjsx/aryanjsx",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/atapas/atapas",
+      "repository": "atapas/atapas",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AtharvaIngale/AtharvaIngale",
+      "repository": "AtharvaIngale/AtharvaIngale",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/atulsingh1501/atulsingh1501",
+      "repository": "atulsingh1501/atulsingh1501",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ayush-sleeping/ayush-sleeping",
+      "repository": "ayush-sleeping/ayush-sleeping",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ayushcmd/ayushcmd",
+      "repository": "ayushcmd/ayushcmd",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/chetannada/chetannada",
+      "repository": "chetannada/chetannada",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ChinmayKaitade/chinmaykaitade",
+      "repository": "ChinmayKaitade/chinmaykaitade",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/chiragjain307/chiragjain307",
+      "repository": "chiragjain307/chiragjain307",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Cod4Nitish/Cod4Nitish",
+      "repository": "Cod4Nitish/Cod4Nitish",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/CodingAce123/CodingAce123",
+      "repository": "CodingAce123/CodingAce123",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/crackyyytech/crackyyytech",
+      "repository": "crackyyytech/crackyyytech",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/cw-shubhamMuniyal/cw-shubhamMuniyal",
+      "repository": "cw-shubhamMuniyal/cw-shubhamMuniyal",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/deepakydv9315/deepakydv9315",
+      "repository": "deepakydv9315/deepakydv9315",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DevanshSharmaT-T/DevanshSharmaT-T",
+      "repository": "DevanshSharmaT-T/DevanshSharmaT-T",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dhananjay-nautiyal/dhananjay-nautiyal",
+      "repository": "dhananjay-nautiyal/dhananjay-nautiyal",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DhavalGojiya/DhavalGojiya",
+      "repository": "DhavalGojiya/DhavalGojiya",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DibyadyutiDas/DibyadyutiDas",
+      "repository": "DibyadyutiDas/DibyadyutiDas",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dilipkumar892/dilipkumar892",
+      "repository": "dilipkumar892/dilipkumar892",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dinesh0085/dinesh0085",
+      "repository": "dinesh0085/dinesh0085",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dwivediprashant/dwivediprashant",
+      "repository": "dwivediprashant/dwivediprashant",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Epsilon-Alpha/Epsilon-Alpha",
+      "repository": "Epsilon-Alpha/Epsilon-Alpha",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Explorer-O7/Explorer-O7",
+      "repository": "Explorer-O7/Explorer-O7",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ez-ankit/ez-ankit",
+      "repository": "ez-ankit/ez-ankit",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/gautamkrishnar/gautamkrishnar",
+      "repository": "gautamkrishnar/gautamkrishnar",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "India in:readme github profile README"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/gk155586/gk155586",
+      "repository": "gk155586/gk155586",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/GOVINDDIXIT/GOVINDDIXIT",
+      "repository": "GOVINDDIXIT/GOVINDDIXIT",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/GraphicsAndroid65/GraphicsAndroid65",
+      "repository": "GraphicsAndroid65/GraphicsAndroid65",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/harsh-gulhane/harsh-gulhane",
+      "repository": "harsh-gulhane/harsh-gulhane",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Het161/Het161",
+      "repository": "Het161/Het161",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hicodersofficial/hicodersofficial",
+      "repository": "hicodersofficial/hicodersofficial",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/httpanand/httpanand",
+      "repository": "httpanand/httpanand",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/iamadarsha/iamadarsha",
+      "repository": "iamadarsha/iamadarsha",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/iprattham/iprattham",
+      "repository": "iprattham/iprattham",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/itsmeshibintmz/itsmeshibintmz",
+      "repository": "itsmeshibintmz/itsmeshibintmz",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/itspyguru/itspyguru",
+      "repository": "itspyguru/itspyguru",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/itsZed0/itsZed0",
+      "repository": "itsZed0/itsZed0",
+      "status": "discovered",
+      "sources": [
+        "India in:readme github profile README"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ItzSudhan/ItzSudhan",
+      "repository": "ItzSudhan/ItzSudhan",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jaisal1311/jaisal1311",
+      "repository": "jaisal1311/jaisal1311",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jattu8602/jattu8602",
+      "repository": "jattu8602/jattu8602",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/karthik558/karthik558",
+      "repository": "karthik558/karthik558",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/KenanGain/KenanGain",
+      "repository": "KenanGain/KenanGain",
+      "status": "discovered",
+      "sources": [
+        "India in:readme github profile README"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/KrishChaY2211/KrishChaY2211",
+      "repository": "KrishChaY2211/KrishChaY2211",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ksharma20/ksharma20",
+      "repository": "ksharma20/ksharma20",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Mahamadayaz/Mahamadayaz",
+      "repository": "Mahamadayaz/Mahamadayaz",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MahekUnnisa/MahekUnnisa",
+      "repository": "MahekUnnisa/MahekUnnisa",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Masterpiece-1802/Masterpiece-1802",
+      "repository": "Masterpiece-1802/Masterpiece-1802",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Mathesh099/Mathesh099",
+      "repository": "Mathesh099/Mathesh099",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Mausam678/Mausam678",
+      "repository": "Mausam678/Mausam678",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MdTabish24/MdTabish24",
+      "repository": "MdTabish24/MdTabish24",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mekkj98/mekkj98",
+      "repository": "mekkj98/mekkj98",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/melvinvarghese/melvinvarghese",
+      "repository": "melvinvarghese/melvinvarghese",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MKishoreDev/MKishoreDev",
+      "repository": "MKishoreDev/MKishoreDev",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MohitPimoli/MohitPimoli",
+      "repository": "MohitPimoli/MohitPimoli",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mrankitgupta/mrankitgupta",
+      "repository": "mrankitgupta/mrankitgupta",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mraxays/mraxays",
+      "repository": "mraxays/mraxays",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mrpawan-gupta/mrpawan-gupta",
+      "repository": "mrpawan-gupta/mrpawan-gupta",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Namnika/Namnika",
+      "repository": "Namnika/Namnika",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/narenkhatwani/narenkhatwani",
+      "repository": "narenkhatwani/narenkhatwani",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/neelabh04/neelabh04",
+      "repository": "neelabh04/neelabh04",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Nikki03-tech/Nikki03-tech",
+      "repository": "Nikki03-tech/Nikki03-tech",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/niladri-1/niladri-1",
+      "repository": "niladri-1/niladri-1",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NishantJLU/NishantJLU",
+      "repository": "NishantJLU/NishantJLU",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Nisheet-Patel/Nisheet-Patel",
+      "repository": "Nisheet-Patel/Nisheet-Patel",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NishkarshRaj/NishkarshRaj",
+      "repository": "NishkarshRaj/NishkarshRaj",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/parakh-gupta/parakh-gupta",
+      "repository": "parakh-gupta/parakh-gupta",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/piquecode/piquecode",
+      "repository": "piquecode/piquecode",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pkshetty15/pkshetty15",
+      "repository": "pkshetty15/pkshetty15",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/poojasha-tech/poojasha-tech",
+      "repository": "poojasha-tech/poojasha-tech",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Prajwalkadam29/Prajwalkadam29",
+      "repository": "Prajwalkadam29/Prajwalkadam29",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pranavattarde/pranavattarde",
+      "repository": "pranavattarde/pranavattarde",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prashant-software-developer/prashant-software-developer",
+      "repository": "prashant-software-developer/prashant-software-developer",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Prathamesh-B/Prathamesh-B",
+      "repository": "Prathamesh-B/Prathamesh-B",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prathamk1483/prathamk1483",
+      "repository": "prathamk1483/prathamk1483",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prathimacode-hub/prathimacode-hub",
+      "repository": "prathimacode-hub/prathimacode-hub",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Priyansh-15/Priyansh-15",
+      "repository": "Priyansh-15/Priyansh-15",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/public-apis/public-apis",
+      "repository": "public-apis/public-apis",
+      "status": "discovered",
+      "sources": [
+        "India in:readme github profile README"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rahuldkjain/rahuldkjain",
+      "repository": "rahuldkjain/rahuldkjain",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme",
+        "India in:readme github profile README"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rajatt95/rajatt95",
+      "repository": "rajatt95/rajatt95",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rajput-hemant/rajput-hemant",
+      "repository": "rajput-hemant/rajput-hemant",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Rajspeaks/Rajspeaks",
+      "repository": "Rajspeaks/Rajspeaks",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RanitManik/RanitManik",
+      "repository": "RanitManik/RanitManik",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ravgeetdhillon/ravgeetdhillon",
+      "repository": "ravgeetdhillon/ravgeetdhillon",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ravikantmahi/Ravikantmahi",
+      "repository": "ravikantmahi/Ravikantmahi",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ravireddy07/ravireddy07",
+      "repository": "ravireddy07/ravireddy07",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ravithemore/ravithemore",
+      "repository": "ravithemore/ravithemore",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rhariskumar3/rhariskumar3",
+      "repository": "rhariskumar3/rhariskumar3",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Rimanshu-Singh/Rimanshu-Singh",
+      "repository": "Rimanshu-Singh/Rimanshu-Singh",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rishavanand/rishavanand",
+      "repository": "rishavanand/rishavanand",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RSGameTech/RSGameTech",
+      "repository": "RSGameTech/RSGameTech",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Rugvedrc/Rugvedrc",
+      "repository": "Rugvedrc/Rugvedrc",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sabyasachi-Seal/Sabyasachi-Seal",
+      "repository": "Sabyasachi-Seal/Sabyasachi-Seal",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sagargoswami2001/sagargoswami2001",
+      "repository": "sagargoswami2001/sagargoswami2001",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sajiyah-Salat/Sajiyah-Salat",
+      "repository": "Sajiyah-Salat/Sajiyah-Salat",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/samar4saeedkhan/samar4saeedkhan",
+      "repository": "samar4saeedkhan/samar4saeedkhan",
+      "status": "discovered",
+      "sources": [
+        "India in:readme github profile README"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SamarpanCoder2002/SamarpanCoder2002",
+      "repository": "SamarpanCoder2002/SamarpanCoder2002",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SamRepository25/SamRepository25",
+      "repository": "SamRepository25/SamRepository25",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sandeepklr12345-gif/sandeepklr12345-gif",
+      "repository": "sandeepklr12345-gif/sandeepklr12345-gif",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sanidhyy/sanidhyy",
+      "repository": "sanidhyy/sanidhyy",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Santhoshkumard11/Santhoshkumard11",
+      "repository": "Santhoshkumard11/Santhoshkumard11",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SAPTARSHI-coder/SAPTARSHI-coder",
+      "repository": "SAPTARSHI-coder/SAPTARSHI-coder",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sashuu69/sashuu69",
+      "repository": "sashuu69/sashuu69",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SayliDholam/SayliDholam",
+      "repository": "SayliDholam/SayliDholam",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sbccas/sbccas",
+      "repository": "sbccas/sbccas",
+      "status": "discovered",
+      "sources": [
+        "India in:readme github profile README"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/serpro69/serpro69",
+      "repository": "serpro69/serpro69",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ShreyaPrasad1209/ShreyaPrasad1209",
+      "repository": "ShreyaPrasad1209/ShreyaPrasad1209",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shriekdj/shriekdj",
+      "repository": "shriekdj/shriekdj",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shrijeetdev/shrijeetdev",
+      "repository": "shrijeetdev/shrijeetdev",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shubham-Akbari/Shubham-Akbari",
+      "repository": "Shubham-Akbari/Shubham-Akbari",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shubham-kumr/shubham-kumr",
+      "repository": "shubham-kumr/shubham-kumr",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Siddhesh-Agarwal/Siddhesh-Agarwal",
+      "repository": "Siddhesh-Agarwal/Siddhesh-Agarwal",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Siddhesh030/Siddhesh030",
+      "repository": "Siddhesh030/Siddhesh030",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/skyv26/skyv26",
+      "repository": "skyv26/skyv26",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/somesh-opps/somesh-opps",
+      "repository": "somesh-opps/somesh-opps",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/spandan-mozumder/spandan-mozumder",
+      "repository": "spandan-mozumder/spandan-mozumder",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/srilakshmikanthanp/srilakshmikanthanp",
+      "repository": "srilakshmikanthanp/srilakshmikanthanp",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Subhadeep998/Subhadeep998",
+      "repository": "Subhadeep998/Subhadeep998",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sugamdeol/Sugamdeol",
+      "repository": "Sugamdeol/Sugamdeol",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sumana2001/sumana2001",
+      "repository": "sumana2001/sumana2001",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/suraj-996/suraj-996",
+      "repository": "suraj-996/suraj-996",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/swapnanildutta/swapnanildutta",
+      "repository": "swapnanildutta/swapnanildutta",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/tarunsinghdev/tarunsinghdev",
+      "repository": "tarunsinghdev/tarunsinghdev",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme",
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thefavmaverick-coder/thefavmaverick-coder",
+      "repository": "thefavmaverick-coder/thefavmaverick-coder",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thefcraft/ThefCraft",
+      "repository": "thefcraft/ThefCraft",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/themayurkumbhar/themayurkumbhar",
+      "repository": "themayurkumbhar/themayurkumbhar",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thesakshijaiswal/thesakshijaiswal",
+      "repository": "thesakshijaiswal/thesakshijaiswal",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thesurajdev/thesurajdev",
+      "repository": "thesurajdev/thesurajdev",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thewickedkarma/thewickedkarma",
+      "repository": "thewickedkarma/thewickedkarma",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/UtkarshPathrabe/UtkarshPathrabe",
+      "repository": "UtkarshPathrabe/UtkarshPathrabe",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/uzumaki-ak/uzumaki-ak",
+      "repository": "uzumaki-ak/uzumaki-ak",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/varunks04/varunks04",
+      "repository": "varunks04/varunks04",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vicky11vicky11/vicky11vicky11",
+      "repository": "vicky11vicky11/vicky11vicky11",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vidhyav656/vidhyav656",
+      "repository": "vidhyav656/vidhyav656",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Vii-Mii/Vii-Mii",
+      "repository": "Vii-Mii/Vii-Mii",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vineet-k09/vineet-k09",
+      "repository": "vineet-k09/vineet-k09",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Vipin-V/vipin-v",
+      "repository": "Vipin-V/vipin-v",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vishalprajapati15/vishalprajapati15",
+      "repository": "vishalprajapati15/vishalprajapati15",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vsmidhun21/vsmidhun21",
+      "repository": "vsmidhun21/vsmidhun21",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/XynaxDev/XynaxDev",
+      "repository": "XynaxDev/XynaxDev",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yaswanthakkireddy/yaswanthakkireddy",
+      "repository": "yaswanthakkireddy/yaswanthakkireddy",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yogeshgiri904/yogeshgiri904",
+      "repository": "yogeshgiri904/yogeshgiri904",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yuvraj-thakur-exe/yuvraj-thakur-exe",
+      "repository": "yuvraj-thakur-exe/yuvraj-thakur-exe",
+      "status": "discovered",
+      "sources": [
+        "topic:github-profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yuvrajnode/yuvrajnode",
+      "repository": "yuvrajnode/yuvrajnode",
+      "status": "discovered",
+      "sources": [
+        "topic:profile-readme India in:readme"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    }
+  ]
+}
