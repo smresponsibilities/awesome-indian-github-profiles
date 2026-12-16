@@ -76,5 +76,11 @@
     "status": "under-review",
     "reason": "Profile describes original animated 3D SVG hero, dot-matrix footer, authored project cards and visual credits stored in repository. Self-reported Asansol Engineering College degree provides India institutional affiliation lead. Verify actual SVG source, originality, rendering, external widgets and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/HarshitNain",
+    "status": "under-review",
+    "reason": "Self-stated India in public profile; custom Python-generated SVG telemetry dashboard, repository workflows and assets, 168 commits observed at https://github.com/HarshitNain/HarshitNain. Verify actual SVG generation, workflow permissions, accessibility, provenance and consent. Do not reproduce personal contact details or treat self-reported credentials as verified.",
+    "checked_on": "2026-12-16"
   }
 ]
