@@ -58,5 +58,11 @@
     "status": "under-review",
     "reason": "Self-stated India; profile includes structured project table, live demonstrations and creative coding showcases. Generic automated snake alone does not qualify; verify original project authorship, README source and rendering, accessibility and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/YashBhavsar29",
+    "status": "under-review",
+    "reason": "Self-stated Pune, India in profile README; game-themed C# player class and level-based presentation of game, XR and development work. Verify original presentation, actual source projects and rendered accessibility; avoid treating self-rated skill percentages as evidence; consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
