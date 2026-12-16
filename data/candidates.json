@@ -34,5 +34,11 @@
     "status": "under-review",
     "reason": "Profile README describes original animated isometric SVG and self-hosted stats; Indian institutional/event links present in README, explicit affiliation still needs stronger evidence; verify originality, generated SVG, rendering and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/anuu936",
+    "status": "under-review",
+    "reason": "Self-stated Nashik, India in https://github.com/anuu936/anuu/blob/main/README.md; retro ASCII terminal profile with project-role table. Lower-priority lead; verify distinctive original design beyond conventional badges, desktop/mobile rendering and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
