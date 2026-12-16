@@ -70,5 +70,11 @@
     "status": "under-review",
     "reason": "Self-stated India location; original contribution-graph animation described in profile README and source at https://github.com/sapthesh/Mario-Contribution-Graph (MIT, 2 stars in reviewed crawl). Python generates an animated SVG game level from contribution history. Verify actual rendered output, asset copyright (Mario-inspired imagery is not necessarily covered by code license), workflow permissions, accessibility and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/SauravMukherjee44",
+    "status": "under-review",
+    "reason": "Profile describes original animated 3D SVG hero, dot-matrix footer, authored project cards and visual credits stored in repository. Self-reported Asansol Engineering College degree provides India institutional affiliation lead. Verify actual SVG source, originality, rendering, external widgets and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
