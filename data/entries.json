@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "name": "Vighnesh Shukla",
+    "category": "Pixel art and retro computing",
+    "url": "https://github.com/SVIGHNESH",
+    "primary_source": "https://github.com/SVIGHNESH/SVIGHNESH/blob/main/README.md",
+    "affiliation_source": "https://github.com/SVIGHNESH/SVIGHNESH/blob/main/README.md",
+    "affiliation_evidence": "Profile README explicitly states based in India.",
+    "description": "A contribution calendar rendered as a pixel-art night sky above a city, generated with a Python skyline script.",
+    "verified_on": "2026-12-16",
+    "status": "documented",
+    "metadata": {
+      "techniques": [
+        "Python-generated skyline SVG",
+        "Contribution calendar visualization",
+        "Pixel-art composition"
+      ],
+      "license": "Profile artwork license not established; linked assets remain creator-owned.",
+      "consent_source": "https://github.com/smresponsibilities/awesome-indian-github-profiles/issues/3#issuecomment-7746141909"
+    }
+  }
+]
