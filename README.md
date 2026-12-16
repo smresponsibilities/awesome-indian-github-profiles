@@ -6,7 +6,9 @@ Find profile READMEs worth studying for their presentation techniques, not follo
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
-No entries have cleared all admission gates yet. This is a review branch, not a launch-ready directory.
+## Pixel art and retro computing
+
+- [Vighnesh Shukla](https://github.com/SVIGHNESH) — A contribution calendar rendered as a pixel-art night sky above a city, generated with a Python skyline script. [Evidence](https://github.com/SVIGHNESH/SVIGHNESH/blob/main/README.md).
 
 ## Contribute
 
