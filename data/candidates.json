@@ -22,5 +22,17 @@
     "status": "under-review",
     "reason": "Vighnesh Shukla — existing reviewed lead. Directory-owner editorial decision pending 2026-12-16; no new outreach authorized.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/farhatkoka",
+    "status": "under-review",
+    "reason": "Project architecture presentation and custom terminal-style SVG generator https://github.com/farhatkoka/tui-profile (README gives Kashmir, India); inspect rendered dark/light profile, original SVG and accessibility; permission pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Het161/Het161",
+    "status": "under-review",
+    "reason": "Profile README describes original animated isometric SVG and self-hosted stats; Indian institutional/event links present in README, explicit affiliation still needs stronger evidence; verify originality, generated SVG, rendering and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
