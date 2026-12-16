@@ -52,5 +52,11 @@
     "status": "under-review",
     "reason": "Original self-updating README authored by creator of Blog Post Workflow, with automated RSS-driven publication list, project descriptions and terminal ASCII footer. India affiliation explicitly self-stated at https://addons.mozilla.org/en-US/firefox/user/11199710/. Verify current workflow source and rendering, accessibility and consent; do not recommend deprecated keepalive workflow.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/TejaPriyan",
+    "status": "under-review",
+    "reason": "Self-stated India; profile includes structured project table, live demonstrations and creative coding showcases. Generic automated snake alone does not qualify; verify original project authorship, README source and rendering, accessibility and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
