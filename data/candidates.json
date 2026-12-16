@@ -64,5 +64,11 @@
     "status": "under-review",
     "reason": "Self-stated Pune, India in profile README; game-themed C# player class and level-based presentation of game, XR and development work. Verify original presentation, actual source projects and rendered accessibility; avoid treating self-rated skill percentages as evidence; consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/sapthesh",
+    "status": "under-review",
+    "reason": "Self-stated India location; original contribution-graph animation described in profile README and source at https://github.com/sapthesh/Mario-Contribution-Graph (MIT, 2 stars in reviewed crawl). Python generates an animated SVG game level from contribution history. Verify actual rendered output, asset copyright (Mario-inspired imagery is not necessarily covered by code license), workflow permissions, accessibility and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
