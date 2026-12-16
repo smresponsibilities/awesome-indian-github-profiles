@@ -2,19 +2,85 @@
   {
     "url": "https://github.com/abhishekk-y/abhishekk-y",
     "status": "under-review",
-    "reason": "Location stated; evaluate distinctive design beyond standard widgets.",
-    "checked_on": "2026-12-12"
+    "reason": "Location stated; evaluate distinctive design beyond standard widgets. Directory-owner editorial decision pending 2026-12-16; no new outreach authorized.",
+    "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/Rajjoshi77",
     "status": "requires-manual-verification",
-    "reason": "Terminal shell; verify public affiliation.",
-    "checked_on": "2026-12-12"
+    "reason": "Terminal shell; verify public affiliation. Directory-owner editorial decision pending 2026-12-16; no new outreach authorized.",
+    "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/abhisheknaiidu",
     "status": "requires-manual-verification",
-    "reason": "Inspect current profile and affiliation.",
-    "checked_on": "2026-12-12"
+    "reason": "Inspect current profile and affiliation. Directory-owner editorial decision pending 2026-12-16; no new outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/SVIGHNESH",
+    "status": "under-review",
+    "reason": "Vighnesh Shukla — existing reviewed lead. Directory-owner editorial decision pending 2026-12-16; no new outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/farhatkoka",
+    "status": "under-review",
+    "reason": "Project architecture presentation and custom terminal-style SVG generator https://github.com/farhatkoka/tui-profile (README gives Kashmir, India); inspect rendered dark/light profile, original SVG and accessibility; permission pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Het161/Het161",
+    "status": "under-review",
+    "reason": "Profile README describes original animated isometric SVG and self-hosted stats; Indian institutional/event links present in README, explicit affiliation still needs stronger evidence; verify originality, generated SVG, rendering and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/anuu936",
+    "status": "under-review",
+    "reason": "Self-stated Nashik, India in https://github.com/anuu936/anuu/blob/main/README.md; retro ASCII terminal profile with project-role table. Lower-priority lead; verify distinctive original design beyond conventional badges, desktop/mobile rendering and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/NishantJLU",
+    "status": "under-review",
+    "reason": "Self-stated Bhopal, India; https://github.com/NishantJLU/NishantJLU documents cyber-systems and interactive portfolio. Evaluate actual README visual quality and original assets separately from linked website; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/gautamkrishnar/gautamkrishnar",
+    "status": "under-review",
+    "reason": "Original self-updating README authored by creator of Blog Post Workflow, with automated RSS-driven publication list, project descriptions and terminal ASCII footer. India affiliation explicitly self-stated at https://addons.mozilla.org/en-US/firefox/user/11199710/. Verify current workflow source and rendering, accessibility and consent; do not recommend deprecated keepalive workflow.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/TejaPriyan",
+    "status": "under-review",
+    "reason": "Self-stated India; profile includes structured project table, live demonstrations and creative coding showcases. Generic automated snake alone does not qualify; verify original project authorship, README source and rendering, accessibility and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/YashBhavsar29",
+    "status": "under-review",
+    "reason": "Self-stated Pune, India in profile README; game-themed C# player class and level-based presentation of game, XR and development work. Verify original presentation, actual source projects and rendered accessibility; avoid treating self-rated skill percentages as evidence; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/sapthesh",
+    "status": "under-review",
+    "reason": "Self-stated India location; original contribution-graph animation described in profile README and source at https://github.com/sapthesh/Mario-Contribution-Graph (MIT, 2 stars in reviewed crawl). Python generates an animated SVG game level from contribution history. Verify actual rendered output, asset copyright (Mario-inspired imagery is not necessarily covered by code license), workflow permissions, accessibility and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/SauravMukherjee44",
+    "status": "under-review",
+    "reason": "Profile describes original animated 3D SVG hero, dot-matrix footer, authored project cards and visual credits stored in repository. Self-reported Asansol Engineering College degree provides India institutional affiliation lead. Verify actual SVG source, originality, rendering, external widgets and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/HarshitNain",
+    "status": "under-review",
+    "reason": "Self-stated India in public profile; custom Python-generated SVG telemetry dashboard, repository workflows and assets, 168 commits observed at https://github.com/HarshitNain/HarshitNain. Verify actual SVG generation, workflow permissions, accessibility, provenance and consent. Do not reproduce personal contact details or treat self-reported credentials as verified.",
+    "checked_on": "2026-12-16"
   }
 ]
