@@ -124,5 +124,17 @@
     "status": "under-review",
     "reason": "Profile README explicitly states Bengaluru, India and has a substantive DevSecOps/homelab presentation with project tables, badges, security-tooling links and structured experience/stack sections. Verify project/experience claims, external badge provenance, rendering/accessibility and explicit consent; do not reproduce personal contact details.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/amananku26",
+    "status": "under-review",
+    "reason": "Self-authored GitHub profile README explicitly states the developer is based in Bengaluru, India. It uses custom light/dark SVG system diagrams, explains frontend architecture/accessibility/performance work, documents an AI-assisted engineering loop, and links selected public projects rather than relying only on generated badges. Employment/impact figures and asset authorship should still be independently checked before approval.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/akashkmt",
+    "status": "under-review",
+    "reason": "GitHub profile README explicitly states Bengaluru, India and presents a compact handwritten profile with concrete public projects including DeskPet, HiringMap, Book Brain, npm packages and a Chrome extension, plus a structured engineering stack. Verify current project ownership/links and professional claims before final approval.",
+    "checked_on": "2026-12-19"
   }
 ]
