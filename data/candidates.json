@@ -100,5 +100,29 @@
     "status": "under-review",
     "checked_on": "2026-12-19",
     "reason": "Self-submitted profile; ownership is confirmed by the connected GitHub account. The profile README is not a badge-only template: it features SM's DEX, a custom interactive handheld-console-style navigation with image-tile links across nine Pokémon generations, plus sections for About, Projects, Work Experience, Achievements and a Developer Dex. README source and local tile/page assets are present in the public profile repository https://github.com/smresponsibilities/smresponsibilities. India affiliation is self-stated by the author in the profile context and supported by the public Chitkara student affiliation used in the author's own project submissions. Candidate fits Interactive Experiences / Games and gamification / Creative Markdown and SVG. Before admission, independently test desktop and mobile GitHub rendering, alt text/keyboard navigation, external/internal link integrity, image loading and screen-reader behavior; do not infer accessibility from visual complexity. Directory-owner review still required. No public listing/admission claimed."
+  },
+  {
+    "url": "https://github.com/ananttripathi",
+    "status": "under-review",
+    "reason": "Profile README explicitly states Bengaluru, India and uses a heavily customized presentation with generated header/typing assets, structured project links, badges and ML/AI portfolio material. Verify asset provenance, current rendering, accessibility/reduced-motion behavior, workflow permissions and explicit consent; do not treat self-reported credentials as independently verified.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/adithya-naik",
+    "status": "under-review",
+    "reason": "Profile README explicitly states Bengaluru, India and presents structured open-source/project material, badges and maintained tooling links rather than a default profile. Verify contribution/project claims, external asset provenance, current rendering/accessibility and explicit consent; do not reproduce personal contact details.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/srinivas-ai-qa",
+    "status": "under-review",
+    "reason": "Profile README explicitly states Bengaluru, India and is a substantive QA/GenAI-testing profile with detailed impact, tooling and experience sections. Verify self-reported metrics/certifications, current rendering/accessibility and explicit consent; do not reproduce contact details or treat employment claims as independently verified.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/Lalatenduswain",
+    "status": "under-review",
+    "reason": "Profile README explicitly states Bengaluru, India and has a substantive DevSecOps/homelab presentation with project tables, badges, security-tooling links and structured experience/stack sections. Verify project/experience claims, external badge provenance, rendering/accessibility and explicit consent; do not reproduce personal contact details.",
+    "checked_on": "2026-12-19"
   }
 ]
