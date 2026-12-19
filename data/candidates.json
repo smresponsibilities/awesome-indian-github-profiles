@@ -94,5 +94,11 @@
     "status": "under-review",
     "reason": "Current source README includes self-reported Hyderabad, India affiliation, locally hosted SVG career/project cards, distinct mobile/desktop assets and light/dark variants. Source https://github.com/Sagargupta16/Sagargupta16 (README blob 20f4510bc6169d980a8073afaa947958ae33857a); generation documented in CHANGELOG.md. Verify actual rendering, alt text, reduced motion, script provenance and explicit consent; do not reproduce contact details or treat self-reported credentials as independently verified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smresponsibilities",
+    "status": "under-review",
+    "checked_on": "2026-12-19",
+    "reason": "Self-submitted profile; ownership is confirmed by the connected GitHub account. The profile README is not a badge-only template: it features SM's DEX, a custom interactive handheld-console-style navigation with image-tile links across nine Pokémon generations, plus sections for About, Projects, Work Experience, Achievements and a Developer Dex. README source and local tile/page assets are present in the public profile repository https://github.com/smresponsibilities/smresponsibilities. India affiliation is self-stated by the author in the profile context and supported by the public Chitkara student affiliation used in the author's own project submissions. Candidate fits Interactive Experiences / Games and gamification / Creative Markdown and SVG. Before admission, independently test desktop and mobile GitHub rendering, alt text/keyboard navigation, external/internal link integrity, image loading and screen-reader behavior; do not infer accessibility from visual complexity. Directory-owner review still required. No public listing/admission claimed."
   }
 ]
